@@ -1,0 +1,6 @@
+{
+  "name": "TechGlass POS",
+  "description": "Sistema de punto de venta e inventario para tiendas de cómputo y hardware de PC con base de datos SQLite, control de roles, cálculo de cambio, impresión de tickets, reportes gráficos y corte de caja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
